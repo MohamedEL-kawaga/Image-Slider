@@ -1,0 +1,64 @@
+.main-content {
+  /* height: 100vh; */
+}
+
+figure figcaption {
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  padding: 6px;
+  margin: auto;
+  background-color: aliceblue;
+  color: black;
+  border-radius: 6px;
+  transform: translateY(110%);
+}
+
+figcaption {
+  transition: all 600ms;
+}
+
+figure:hover figcaption {
+  transform: translateY(0%);
+}
+
+.my-modal {
+  background-color: #000000c1;
+
+  img {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: calc(16/9);
+    object-fit: cover;
+  }
+}
+
+.fa-circle-xmark {
+  color: beige;
+  top: 10px;
+  right: 10px;
+}
+
+.fa-circle-arrow-left {
+  color: beige;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.fa-circle-arrow-right {
+  color: beige;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .vh-lg-100 {
+    height: 100vh;
+  }
+}
